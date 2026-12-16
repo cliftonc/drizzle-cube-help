@@ -61,6 +61,11 @@ npm run preview
 
 The preview serves Astro's static output; it does not emulate the Cloudflare Worker routing in `src/worker.ts`.
 
+## Troubleshooting
+
+- If port 4321 is in use, Astro may choose another port or fail to start. Check the terminal output for the actual URL or error, or request another available port with `npm run dev -- --port 4322` (choose a different port if 4322 is also occupied).
+- If `npm ci` reports a Node-version incompatibility, check `node --version` and use Node.js 22 or newer as listed in [Prerequisites](#prerequisites). Other installation failures may have different causes; check the error output.
+
 ## Contributor checks
 
 ```bash
