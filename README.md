@@ -69,6 +69,8 @@ npm run lint      # Check source formatting and lint rules
 npm run typecheck # Run Astro and TypeScript checks
 ```
 
+If the repo's ESLint config supports it, `npm run lint -- --fix` applies the automatic fixes.
+
 ## Project structure
 
 ```text
